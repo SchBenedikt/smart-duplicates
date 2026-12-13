@@ -1,0 +1,11 @@
+parameters:
+    level: 5
+    paths:
+        - lib/Service
+        - tests/unit
+    bootstrapFiles:
+        - tests/bootstrap.php
+    scanDirectories:
+        - %currentWorkingDirectory%/../../lib/public
+        - %currentWorkingDirectory%/../../3rdparty/psr/log/src
+        - %currentWorkingDirectory%/../../3rdparty/psr/clock/src

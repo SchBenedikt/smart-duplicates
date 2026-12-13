@@ -1,0 +1,35 @@
+{
+    "name": "smart-duplicates/smart_duplicates",
+    "description": "Intelligent image duplicate detection for Nextcloud",
+    "type": "project",
+    "license": "AGPL-3.0-or-later",
+    "require": {
+        "php": ">=8.2",
+        "ext-gd": "*",
+        "ext-exif": "*",
+        "ext-hash": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "OCA\\SmartDuplicates\\": "lib/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "OCA\\SmartDuplicates\\Tests\\": "tests/"
+        },
+        "classmap": [
+            "tests/unit/Helper/"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find lib appinfo templates tests -name '*.php' -print0 | xargs -0 -n1 php -l",
+        "phpstan": "phpstan analyse --memory-limit=1G"
+    }
+}

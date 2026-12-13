@@ -1,0 +1,13 @@
+/vendor/
+/node_modules/
+/js/
+/css/*
+!/css/.gitkeep
+/build/
+/coverage/
+.phpunit.cache
+.phpunit.result.cache
+tsconfig.tsbuildinfo
+*.log
+
+/prompt.md
